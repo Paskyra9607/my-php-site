@@ -1,0 +1,10 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs / cache
+*.log
+
+# If you store uploads locally
+uploads/
